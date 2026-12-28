@@ -14,7 +14,7 @@ class Solution {
 
         if(count>nums.length) return nums[nums.length-1];
 
-        int prev=0;
+        int prev=Integer.MIN_VALUE;
         for(int i=0;i<nArr.length;i++){
             if(prev!=nArr[i]){
                 count--;
