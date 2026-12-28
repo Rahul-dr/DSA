@@ -1,16 +1,17 @@
 class Solution {
     public boolean isAnagram(String s, String t) {
 
-        if(s.length()!=t.length()) return false;
-
-        int[] count=new int[26];
+        int[] count=new int[123];
 
         char[] c1=s.toCharArray();
         char[] c2=t.toCharArray();
 
-        for(int i=0;i<s.length();i++){
-            count[c1[i]-'a']++;
-            count[c2[i]-'a']--;
+        for(int i=0;i<c1.length;i++){
+            count[c1[i]]++;
+        }
+
+        for(int i=0;i<c2.length;i++){
+            count[c2[i]]--;
         }
 
         for(int n: count){
@@ -18,6 +19,5 @@ class Solution {
         }
 
         return true;
-
     }
 }
