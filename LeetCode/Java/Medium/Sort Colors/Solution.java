@@ -16,5 +16,8 @@ class Solution {
             nums[si]=temp; 
 
         }
+
+
+        
     }
 }
