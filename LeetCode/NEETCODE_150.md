@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 17 / 150 (11.3%)
+- **Completed:** 18 / 150 (12.0%)
 
 ---
 
@@ -154,7 +154,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [x] [Maximum Subarray](./Java/Medium/53. Maximum Subarray/)
 - [x] [Jump Game](./Java/Medium/55. Jump Game/)
 - [x] [Jump Game II](./Java/Medium/45. Jump Game II/)
-- [ ] Gas Station
+- [x] [Gas Station](./Java/Medium/Gas Station/)
 - [ ] Hand of Straights
 - [ ] Merge Triplets to Form Target Triplet
 - [ ] Partition Labels
