@@ -8,7 +8,7 @@ class Solution {
             i=i+2;
         }
 
-        int j=0;
+        int j=1;
         while(j<nums.length){
             s2+=nums[j];
             j=j+2;
