@@ -3,6 +3,8 @@ class Solution {
         int n=cost.length;
         int[] r=new int[n+1];
 
+        r[0]=0;
+        r[1]=0;
 
         for(int i=2; i<=n;i++){
             int fo=r[i-1]+cost[i-1];
