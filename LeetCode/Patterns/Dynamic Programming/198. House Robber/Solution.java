@@ -1,20 +1,24 @@
 class Solution {
     public int rob(int[] nums) {
-        int s1=0, s2=0;
+        int sum=0;
+        int ps=0;
+        int nb=0;
+        for(int i=0;i<nums.length;i++){
+            if(i==nb+1){
+                int s=Math.max(sum, ps+nums[i]);
+                if(s>sum){
+                    ps=sum;
+                    sum=s;
+                    nb=i;
+                }
+            }else{
+                ps=sum;
+                sum=sum+nums[i];
+                nb=i;
+            }
+            
 
-        int i=0;
-        while(i<nums.length){
-            s1+=nums[i];
-            i=i+2;
         }
-
-        int j=1;
-        while(j<nums.length){
-            s2+=nums[j];
-            j=j+2;
-        }
-
-        int res=Math.max(s1, s2);
-        return res;
+        return sum;
     }
 }
